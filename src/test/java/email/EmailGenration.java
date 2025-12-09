@@ -10,8 +10,9 @@ public class EmailGenration {
         String tdate = today.replaceAll("\\s", "");
         String dremove = tdate.replaceAll("\\:", "");
         String emailadd = dremove+"@gmail.com";
-        
+        System.out.println("bharath");
         System.out.println(emailadd);
     }
 }
+
 
